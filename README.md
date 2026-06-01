@@ -1,30 +1,4 @@
-<!-- HEADER BANNER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f62fe,100:6929c4&height=200&section=header&text=Rithika%20Sri%20B&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=QA%20Engineer%20%7C%20Manual%20%26%20Automation%20Testing&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
-</div>
 
-<!-- TYPING ANIMATION -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=0F62FE&center=true&vCenter=true&width=600&lines=QA+Engineer+%7C+Manual+%26+Automation;Selenium+%7C+TestNG+%7C+Java+%7C+Postman;Breaking+things+so+users+don%27t+have+to+%F0%9F%90%9B;Open+to+Remote+%26+Freelance+Opportunities" alt="Typing SVG" />
-</div>
-
-<br/>
-
-<!-- BADGES -->
-<div align="center">
-  <a href="https://linkedin.com/in/rithika-sri-b-630913262">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:rithikasri2004@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Remote%20%26%20Freelance-brightgreen?style=for-the-badge&logo=checkmarx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Location-Bangalore%2C%20India-orange?style=for-the-badge&logo=google-maps&logoColor=white" />
-</div>
-
-<br/>
-
----
 
 ## 👋 About Me
 
